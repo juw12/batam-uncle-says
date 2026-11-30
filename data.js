@@ -1105,46 +1105,6 @@ window.BUS_DATA = {
   "runs_source": "https://indonesiamarathon.com/llms-full.txt",
   "runs": [
    {
-    "id": "run-polibatam-run-2026",
-    "name": "Polibatam Run 2026",
-    "start": "2026-11-29",
-    "end": "2026-11-29",
-    "venue": "Politeknik Negeri Batam",
-    "confirmed": false,
-    "kind": "run",
-    "sources": [
-     {
-      "label": "Indonesia Marathon",
-      "url": "https://indonesiamarathon.com/event/polibatam-run-2026"
-     }
-    ],
-    "type": "Fun Run",
-    "distance": "5K, 10K",
-    "fee_low": 126000,
-    "fee_high": 180000,
-    "signup": "https://polibatam.id/FunRun2026"
-   },
-   {
-    "id": "run-run-the-city",
-    "name": "RUN THE CITY",
-    "start": "2026-11-29",
-    "end": "2026-11-29",
-    "venue": "K Square Mall",
-    "confirmed": false,
-    "kind": "run",
-    "sources": [
-     {
-      "label": "Indonesia Marathon",
-      "url": "https://indonesiamarathon.com/event/run-the-city"
-     }
-    ],
-    "type": "Fun Run",
-    "distance": "5K",
-    "fee_low": 200000,
-    "fee_high": 200000,
-    "signup": "https://bravepay.store/competitions/run-the-city-yamaha-1793390155"
-   },
-   {
     "id": "run-batam-night-run-vol-2",
     "name": "Batam Night Run Vol. 2",
     "start": "2026-12-02",
