@@ -1145,6 +1145,26 @@ window.BUS_DATA = {
     "signup": "https://artatix.co.id/event/indo_marines_run_2026"
    },
    {
+    "id": "run-batam-night-run-2026-vol-3",
+    "name": "Batam Night Run 2026 Vol. 3",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "venue": "Harbourbay Downtown",
+    "confirmed": false,
+    "kind": "run",
+    "sources": [
+     {
+      "label": "Indonesia Marathon",
+      "url": "https://indonesiamarathon.com/event/batam-night-run-2026-vol-3"
+     }
+    ],
+    "type": "Road Run",
+    "distance": "5K",
+    "fee_low": 200000,
+    "fee_high": 200000,
+    "signup": "https://link.tiptip.id/BatamNightRun3"
+   },
+   {
     "id": "run-gogo-run-2026",
     "name": "GOGO RUN 2026",
     "start": "2026-12-13",
@@ -1203,6 +1223,46 @@ window.BUS_DATA = {
     "fee_low": 145000,
     "fee_high": 145000,
     "signup": "https://docs.google.com/forms/d/e/1FAIpQLSe_PEmFf_ymTkfGjZplZ7Y-10nK6yhR6fxZ4R8CWhoiUdALyA/viewform"
+   },
+   {
+    "id": "run-trans-barelang-ultra-marathon-2027",
+    "name": "Trans Barelang Ultra Marathon 2027",
+    "start": "2027-01-23",
+    "end": "2027-01-24",
+    "venue": "Jembatan Barelang 1",
+    "confirmed": false,
+    "kind": "run",
+    "sources": [
+     {
+      "label": "Indonesia Marathon",
+      "url": "https://indonesiamarathon.com/event/trans-barelang-ultra-marathon-2027"
+     }
+    ],
+    "type": "Road Run",
+    "distance": "23K, 55K",
+    "fee_low": 450000,
+    "fee_high": 1000000,
+    "signup": "https://my.raceresult.com/434110/home"
+   },
+   {
+    "id": "run-batam-fun-run-78k",
+    "name": "Batam Fun Run 7.8K",
+    "start": "2027-01-24",
+    "end": "2027-01-24",
+    "venue": "Simpang Martabak Har Nagoya",
+    "confirmed": false,
+    "kind": "run",
+    "sources": [
+     {
+      "label": "Indonesia Marathon",
+      "url": "https://indonesiamarathon.com/event/batam-fun-run-78k"
+     }
+    ],
+    "type": "Fun Run",
+    "distance": "7.8K",
+    "fee_low": 200000,
+    "fee_high": 200000,
+    "signup": "https://batamfunrun.id/"
    },
    {
     "id": "run-six-to-six-night-trail-endurance",
