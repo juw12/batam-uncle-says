@@ -1105,26 +1105,6 @@ window.BUS_DATA = {
   "runs_source": "https://indonesiamarathon.com/llms-full.txt",
   "runs": [
    {
-    "id": "run-batam-night-run-vol-2",
-    "name": "Batam Night Run Vol. 2",
-    "start": "2026-12-02",
-    "end": "2026-12-02",
-    "venue": "Bukit Tiban Vitka",
-    "confirmed": false,
-    "kind": "run",
-    "sources": [
-     {
-      "label": "Indonesia Marathon",
-      "url": "https://indonesiamarathon.com/event/batam-night-run-vol-2"
-     }
-    ],
-    "type": "Road Run",
-    "distance": "5K",
-    "fee_low": 200000,
-    "fee_high": 200000,
-    "signup": "https://link.tiptip.id/BatamNightRun3"
-   },
-   {
     "id": "run-indo-marines-run-2026",
     "name": "Indo Marines Run 2026",
     "start": "2026-12-06",
