@@ -1100,7 +1100,7 @@ window.BUS_DATA = {
    }
   },
   "source": "https://batam.co.id/event-batam/",
-  "as_of": "2026-11-29",
+  "as_of": "2026-12-05",
   "list": [],
   "runs_source": "https://indonesiamarathon.com/llms-full.txt",
   "runs": [
