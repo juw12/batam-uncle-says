@@ -540,8 +540,7 @@ window.BUS_DATA = {
    "batam": [
     "Batam Centre",
     "Gold Coast Bengkong",
-    "Sekupang",
-    "Waterfront City"
+    "Sekupang"
    ],
    "minutes": "60-70",
    "first_last_from_sg": "08:00 / 21:50",
@@ -650,7 +649,7 @@ window.BUS_DATA = {
  "return_ferries": {
   "note_en": "Last daily sailing from Batam to Singapore, Batam time (WIB). Arrive at the terminal about 1 hour before.",
   "source": "https://batam.co.id/transportasi/panduan-feri-batam-singapura-lima-pelabuhan/",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-07",
   "verified": false,
   "last": [
    {
@@ -718,12 +717,6 @@ window.BUS_DATA = {
     "to": "HarbourFront",
     "operator": "Sindo Ferry",
     "time": "06:00"
-   },
-   {
-    "from": "Waterfront City",
-    "to": "HarbourFront",
-    "operator": "Sindo Ferry",
-    "time": "13:20"
    },
    {
     "from": "Batam Centre",
@@ -811,7 +804,7 @@ window.BUS_DATA = {
  "routes": {
   "note_en": "Departures from Singapore to Batam, Singapore time (SGT), read from each operator's official timetable.",
   "source": "https://batam.co.id/transportasi/panduan-feri-batam-singapura-lima-pelabuhan/",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-07",
   "verified": false,
   "list": [
    {
@@ -867,8 +860,8 @@ window.BUS_DATA = {
    {
     "operator": "Sindo Ferry",
     "first": "10:20",
-    "sailings": 5,
-    "last_daily": "16:30",
+    "sailings": 4,
+    "last_daily": "17:20",
     "sg": "Tanah Merah",
     "batam": "Batam Centre"
    },
@@ -919,14 +912,6 @@ window.BUS_DATA = {
     "last_daily": "20:30",
     "sg": "HarbourFront",
     "batam": "Sekupang"
-   },
-   {
-    "operator": "Sindo Ferry",
-    "first": "10:00",
-    "sailings": 2,
-    "days": "Saturday and Sunday only",
-    "sg": "HarbourFront",
-    "batam": "Waterfront City"
    }
   ]
  },
