@@ -1105,26 +1105,6 @@ window.BUS_DATA = {
   "runs_source": "https://indonesiamarathon.com/llms-full.txt",
   "runs": [
    {
-    "id": "run-indo-marines-run-2026",
-    "name": "Indo Marines Run 2026",
-    "start": "2026-12-06",
-    "end": "2026-12-06",
-    "venue": "Yonif 10 Marinir Barelang Bridge",
-    "confirmed": false,
-    "kind": "run",
-    "sources": [
-     {
-      "label": "Indonesia Marathon",
-      "url": "https://indonesiamarathon.com/event/indo-marines-run-2026"
-     }
-    ],
-    "type": "Trail Run",
-    "distance": "5K",
-    "fee_low": 225000,
-    "fee_high": 300000,
-    "signup": "https://artatix.co.id/event/indo_marines_run_2026"
-   },
-   {
     "id": "run-batam-night-run-2026-vol-3",
     "name": "Batam Night Run 2026 Vol. 3",
     "start": "2026-12-12",
