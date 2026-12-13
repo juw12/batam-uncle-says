@@ -1090,26 +1090,6 @@ window.BUS_DATA = {
   "runs_source": "https://indonesiamarathon.com/llms-full.txt",
   "runs": [
    {
-    "id": "run-batam-night-run-2026-vol-3",
-    "name": "Batam Night Run 2026 Vol. 3",
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "venue": "Harbourbay Downtown",
-    "confirmed": false,
-    "kind": "run",
-    "sources": [
-     {
-      "label": "Indonesia Marathon",
-      "url": "https://indonesiamarathon.com/event/batam-night-run-2026-vol-3"
-     }
-    ],
-    "type": "Road Run",
-    "distance": "5K",
-    "fee_low": 200000,
-    "fee_high": 200000,
-    "signup": "https://link.tiptip.id/BatamNightRun3"
-   },
-   {
     "id": "run-gogo-run-2026",
     "name": "GOGO RUN 2026",
     "start": "2026-12-13",
