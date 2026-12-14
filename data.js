@@ -1090,46 +1090,6 @@ window.BUS_DATA = {
   "runs_source": "https://indonesiamarathon.com/llms-full.txt",
   "runs": [
    {
-    "id": "run-gogo-run-2026",
-    "name": "GOGO RUN 2026",
-    "start": "2026-12-13",
-    "end": "2026-12-13",
-    "venue": "K-Square Batam",
-    "confirmed": false,
-    "kind": "run",
-    "sources": [
-     {
-      "label": "Indonesia Marathon",
-      "url": "https://indonesiamarathon.com/event/gogo-run-2026"
-     }
-    ],
-    "type": "Fun Run",
-    "distance": "10K",
-    "fee_low": 350000,
-    "fee_high": 350000,
-    "signup": "https://my.raceresult.com/426982/info"
-   },
-   {
-    "id": "run-max-move-walk-3k",
-    "name": "MAX MOVE WALK 3K",
-    "start": "2026-12-13",
-    "end": "2026-12-13",
-    "venue": "MaxOne Batam Hotel",
-    "confirmed": false,
-    "kind": "run",
-    "sources": [
-     {
-      "label": "Indonesia Marathon",
-      "url": "https://indonesiamarathon.com/event/max-move-walk-3k"
-     }
-    ],
-    "type": "Fun Run",
-    "distance": "3K",
-    "fee_low": 35000,
-    "fee_high": 50000,
-    "signup": "https://www.loket.com/event/max-move-walk-3k-wjr"
-   },
-   {
     "id": "run-tak-sabar-run-2027",
     "name": "Tak Sabar Run 2027",
     "start": "2027-01-17",
@@ -1188,25 +1148,6 @@ window.BUS_DATA = {
     "fee_low": 200000,
     "fee_high": 200000,
     "signup": "https://batamfunrun.id/"
-   },
-   {
-    "id": "run-six-to-six-night-trail-endurance",
-    "name": "Six to Six Night Trail Endurance",
-    "start": "2027-07-25",
-    "end": "2027-07-25",
-    "venue": "Batam",
-    "confirmed": false,
-    "kind": "run",
-    "sources": [
-     {
-      "label": "Indonesia Marathon",
-      "url": "https://indonesiamarathon.com/event/six-to-six-night-trail-endurance"
-     }
-    ],
-    "type": "Trail Run",
-    "distance": "9K",
-    "fee_low": 450000,
-    "fee_high": 600000
    }
   ]
  }
