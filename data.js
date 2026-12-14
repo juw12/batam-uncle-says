@@ -649,7 +649,7 @@ window.BUS_DATA = {
  "return_ferries": {
   "note_en": "Last daily sailing from Batam to Singapore, Batam time (WIB). Arrive at the terminal about 1 hour before.",
   "source": "https://batam.co.id/transportasi/panduan-feri-batam-singapura-lima-pelabuhan/",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-14",
   "verified": false,
   "last": [
    {
@@ -784,7 +784,7 @@ window.BUS_DATA = {
     "from": "Sekupang",
     "to": "HarbourFront",
     "operator": "BatamFast",
-    "time": "17:40"
+    "time": "20:30"
    },
    {
     "from": "Sekupang",
@@ -804,7 +804,7 @@ window.BUS_DATA = {
  "routes": {
   "note_en": "Departures from Singapore to Batam, Singapore time (SGT), read from each operator's official timetable.",
   "source": "https://batam.co.id/transportasi/panduan-feri-batam-singapura-lima-pelabuhan/",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-14",
   "verified": false,
   "list": [
    {
@@ -892,7 +892,7 @@ window.BUS_DATA = {
    {
     "operator": "BatamFast",
     "first": "08:20",
-    "sailings": 5,
+    "sailings": 6,
     "last_daily": "19:30",
     "sg": "HarbourFront",
     "batam": "Sekupang"
