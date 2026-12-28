@@ -1,5 +1,5 @@
 /* Batam Uncle Says - offline cache. Bump VERSION when files change. */
-const VERSION = "bus-2026-12-21-p0631";
+const VERSION = "bus-2026-12-28-p0731";
 const FILES = [
   "./",
   "index.html",
